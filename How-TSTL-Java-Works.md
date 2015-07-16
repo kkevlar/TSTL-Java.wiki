@@ -47,8 +47,19 @@ TSTL-Java supports a variety of arguments (aka switches) supplies through the co
 All items marked with an (*) do not require a value to be passed as as a switch.
 
 ###Parsing, and the generated SUT.java
+When once executed, tstljava.jar will search the working directory for a .tstl [source file](https://github.com/flipturnapps/TSTL-Java/tree/master/tstl-samples). Once found, classes and folders will be generated and stored in the working directory. 
+####SUT.java
 
+####gensrc folder
 
+####genbin folder
 
+####lib folder
 
+###Behind-the-scenes storage
 
+###User-defined classes and binaries
+
+###Incorporating Source code coverage
+
+##Running the tests
