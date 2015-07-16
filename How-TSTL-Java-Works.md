@@ -1,1 +1,1 @@
-TODO
+**Note:** this page is about the inner workings of TSTL-Java. For a step-by-step tutorial on running tests with this tool, see "Getting Started with TSTL-Java".
