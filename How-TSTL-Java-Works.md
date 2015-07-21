@@ -44,19 +44,21 @@ TSTL-Java supports a variety of arguments (aka switches) supplies through the co
 * **-a,--noappend:** If provided, the final (failing) action will not be appended to the end of each test subtest when reducing. If in doubt, do not include this switch.*
 * **-p,--path:** Path to working directory. If using the command line utility (ie `tstljava <switches>`), then this will be provided automatically.  If you are running TSTL-Java directly from its .jar archive, it must be manually provided for the tool to function properly.
 
-All items marked with an (*) do not require a value to be passed as as a switch.
+All items marked with an (*) do not require an argument to be passed with the switch.
 
 ###Parsing, and the generated SUT.java
 When once executed, tstljava.jar will search the working directory for a .tstl [source file](https://github.com/flipturnapps/TSTL-Java/tree/master/tstl-samples). Once found, classes and folders will be generated and stored in the working directory. 
 ####SUT.java
+The generated java source file made from the .tstl source file. Contains the entire test defined by the .tstl file.  Tester classes use this class to run tests.
 
 ####gensrc folder
+Contains SUT.java and its dependencies (as .java source files) 
 
 ####genbin folder
+Compiled Java binaries from the gensrc folder.
 
 ####lib folder
-
-###Behind-the-scenes storage
+TSTL-Java dependencies. Client source code dependencies and libraries can live here too.
 
 ###User-defined classes and binaries
 
