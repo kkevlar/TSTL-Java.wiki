@@ -62,3 +62,6 @@ TSTL-Java dependencies. Client source code dependencies and libraries can live h
 
 ###User-defined classes and binaries
 If at all possible, client java source files should be put in *TSTL-Java Home Directory*/src/. If your source is packaged up, (ie com.company.example.project), TSTL-Java will recurse through subdirectories of src. Otherwise, add the .jar archive or source directory to the classpath with -j switch.
+
+####Code coverage
+See ["The .tstl Source File"](../wiki/The-.tstl-Source-File) to learn how to get source code coverage on client classes.
