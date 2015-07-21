@@ -20,7 +20,7 @@ Newer releases of this tool come with an install package, stored as a .zip archi
 * **tstljava:** This script is responsible for making tstljava available at the command line.  Provides user-defined command line arguments to tstljava.jar at execution.
   * On unix machines, it lives in `/usr/bin`
   * On Windows machines, you can find it in `TBD`
-* **uninstall:** Careful, executing this script will not only remove the tstljava script from your command line path, but will also delete the [*TSTL-Java Home Directory*](#Behind the scenes of TSTL-Java).  Requires root/admin permissions.
+* **uninstall:** Careful, executing this script will not only remove the tstljava script from your command line path, but will also delete the *TSTL-Java Home Directory*.  Requires root/admin permissions.
 
 ##Running TSTL-Java from the command line
 Once the tool has been installed, TSTL-Java can be executed from the command line by using `tstljava <switches>`.
