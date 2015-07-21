@@ -49,5 +49,8 @@ This section will walk you through running your first example test.
     * Copy your jar(s) to the "lib" folder.
     * Remember to add your jar(s) to the classpath at runtime by using the switch -j "lib/name_of_jar"
       * Split up multiple additions to the classpath with a colon (:).
-* If your code is in a package, use the @import line in tstljava to ...
+* If your code is in a package, be sure to use the @import line in tstljava.
+
+##Final Note
+Happy Testing. If the instructions do not work properly, please raise an issue.
 
