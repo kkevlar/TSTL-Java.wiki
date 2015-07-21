@@ -61,7 +61,4 @@ Compiled Java binaries from the gensrc folder.
 TSTL-Java dependencies. Client source code dependencies and libraries can live here too.
 
 ###User-defined classes and binaries
-
-###Incorporating Source code coverage
-
-##Running the tests
+If at all possible, client java source files should be put in *TSTL-Java Home Directory*/src/. If your source is packaged up, (ie com.company.example.project), TSTL-Java will recurse through subdirectories of src. Otherwise, add the .jar archive or source directory to the classpath with -j switch.
