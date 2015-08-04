@@ -5,7 +5,7 @@ Learning how TSTL-Java works behind the scenes will allow you to modify or custo
 
 **A quick definition:** *TSTL-Java Home Directory* is not an environment variable, but, depending on the operating system, can be defined as:
 * `$HOME/.tstljava/` on Unix machines 
-* `%HOME%/AppData/Roaming/TstlJava/` on Windows machines
+* `%HOME%/AppData/Roaming/tstljava/` on Windows machines
 
 ##Installation
 Please note that install, uninstall, and command line execution scripts are not yet available for Windows machines.
@@ -19,7 +19,7 @@ Newer releases of this tool come with an install package, stored as a .zip archi
   * Storing unused command line arguments
 * **tstljava:** This script is responsible for making tstljava available at the command line.  Provides user-defined command line arguments to tstljava.jar at execution.
   * On unix machines, it lives in `/usr/bin`
-  * On Windows machines, you can find it in `TBD`
+  * On Windows machines, you can find it in `C:\Users\Windows\` (aka %SYSTEMROOT%)
 * **uninstall:** Careful, executing this script will not only remove the tstljava script from your command line path, but will also delete the *TSTL-Java Home Directory*.  Requires root/admin permissions.
 
 ##Running TSTL-Java from the command line
