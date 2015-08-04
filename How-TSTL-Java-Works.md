@@ -5,7 +5,7 @@ Learning how TSTL-Java works behind the scenes will allow you to modify or custo
 
 **A quick definition:** *TSTL-Java Home Directory* is not an environment variable, but, depending on the operating system, can be defined as:
 * `$HOME/.tstljava/` on Unix machines 
-* `%HOME%/AppData/Roaming/tstljava/` on Windows machines
+* `C:\Users\<user_name>\AppData\Roaming\tstljava` on Windows machines
 
 ##Installation
 Please note that install, uninstall, and command line execution scripts are not yet available for Windows machines.
