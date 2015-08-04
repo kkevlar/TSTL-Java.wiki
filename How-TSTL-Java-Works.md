@@ -31,11 +31,13 @@ Because the project to be tested can live virtually anywhere on the disk, tstlja
 ###Arguments at runtime
 TSTL-Java supports a variety of arguments (aka switches) supplies through the command line. Here they are listed in order from simple to complex. 
 * **-h,--help:** Displays help.*
+* **-x,--noparse:** Forces tstljava to go directly into a tester without parsing a tstl source file first. Useful if the tstl file is unchanged since the last time you ran without this switch.  If the generated source/binaries have been deleted are haven't been generated yet, tstljava will have errors. *
 * **-t,--tstl:** Path to tstl file (if not in working directory).
   * Must be a valid filepath which can be used to construct a java.io.File.
 * **-j,--classpath:** Path to Jars or directories to add to the classpath at compiletime and runtime. Should be used when outside dependencies are required, or the code under test will be stored in an unexpected location.
   * Each path can be absolute or relative to the working directory.
   * Paths should be separated by **~** **:** or **,**
+* **-r,--allowreinit:** Should tstljava overwrite unused pool variables to generate tests? "0" means never, "1" allows re-initialization when it is explicitly defined in tstl with a "~", and "2" forces the tester to treat all variables (used or unused) as used- making them candidates for being overwritten. Default is (1). 
 * **-m,--timeout:** Timeout in milliseconds. Default is one minute (or 60000 ms).
 * **-d,--printdelay** Delay (in millisecons) between entire tests printed. Default is 10 seconds (or 10000 ms).
 * **-i,--ignorecheck:** Should the tester ignore `property:` lines in tstl? Key: **0**=never, **1**=when not reducing tests, **2**=always.
