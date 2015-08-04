@@ -28,7 +28,7 @@ Once the tool has been installed, TSTL-Java can be executed from the command lin
 ###Dependency on the command line Working Directory
 Because the project to be tested can live virtually anywhere on the disk, tstljava requires you to set your terminal/command prompt's working directory to where the software under test, .tstl source file, and generated files should go.  This can be set with the command `cd <path>`.
 
-###Arguments at runtime
+###Arguments at runtime (switches)
 TSTL-Java supports a variety of arguments (aka switches) supplies through the command line. Here they are listed in order from simple to complex. 
 * **-h,--help:** Displays help.*
 * **-x,--noparse:** Forces tstljava to go directly into a tester without parsing a tstl source file first. Useful if the tstl file is unchanged since the last time you ran without this switch.  If the generated source/binaries have been deleted are haven't been generated yet, tstljava will have errors. *
