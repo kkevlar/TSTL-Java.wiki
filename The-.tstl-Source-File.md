@@ -1,5 +1,9 @@
 ##Syntax
 TSTL stands for Template-Based Scripting Language, and as such, tstl is its own scripting language and has some special Syntax.  Even TSTL-Java has its own flavor of syntax.
+###Pool
+A major feature of tstl is a pool of variables which can be acted upon by various actions. To define one of these variables, use the line `pool: Class %VARNAME% #` where "Class" refers to the class name of the object to be created (all pool variables must be objects, not primatives), "VARNAME" refers to the name of the variable stored in the pool, and "#" refers to the number of such type of variable which the pool contains. 
+
+To use this variable in an action, replace what variable name would be valid in Java code with %VARNAME%, where "VARNAME" refers to the definition in the pool lines. When there are multiple variables from the same `pool:` entry, %VARNAME% refers to all of them at once; an action will be created for each relevant value in the pool.
 ###'@import' tag
 A line starting with `@import` will import the package or class supplied after the tag. The line `@import java.awt.Color` will import the Color class.
 ###'source:' tag
