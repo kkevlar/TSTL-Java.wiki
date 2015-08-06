@@ -10,10 +10,12 @@ To use this variable in an action, replace what variable name would be valid in 
 An action line defines an action on your code that tstl can make. All actions will be made into a generated Java class, all implementing the [Action](https://github.com/flipturnapps/TSTL-Java/blob/master/src/Action.java) interface. Actions normally act on pool values (see above), whether initializing them or calling methods on them.
 
 ####Initialization Actions
-Actions that initialize pool values use the `:=` idenfifier.  An example Initialization Action could be: `%INT% := %[0..5]%`.  **Note:** if the pool contains three INTs (ie `pool: Integer %INT% 3`) then this action will have 3 x 6 = 18 different action classes.  This is because each of the three ints can be initialized with one of six (0,1,2,3,4,5) values.  
+Actions that initialize pool values use the `:=` identifier.  An example Initialization Action could be: `%INT% := %[0..5]%`.  **Note:** if the pool contains three INTs (ie `pool: Integer %INT% 3`) then this action will have 3 x 6 = 18 different action classes.  This is because each of the three ints can be initialized with one of six (0,1,2,3,4,5) values.  
+
+If the pool value attempting to be initialized is a non-null value and a method hasn't been used in another action, this action will be disabled and not be called by a tester until one of the aforementioned conditions become false. **Exception:** If the variable being initialized is preceded by a "~", the initialization action will be enabled regardless of the above conditions: `~%INT% := %[0..5]%`
 
 ####Non-Initialization
-Actions which do not contain the `:=` identifier will not initialize a pool value, but often will use the pool values.
+Actions which do not contain the `:=` identifier will not initialize a pool value, but often will use the pool values. These types of actions will still be converted to classes implementing Actions, and are treated the same as initializations.
  
 ##Tags
 
