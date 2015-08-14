@@ -16,7 +16,7 @@ Newer releases of this tool come with an install package, stored as a .zip archi
   * Copying SUT.java and its dependencies to the gensrc folder within the working directory
   * Storing unused command line arguments
 * **tstljava:** This script is responsible for making tstljava available at the command line.  Provides user-defined command line arguments to tstljava.jar at execution.
-  * On Windows machines, you can find it in `C:\Users\Windows\` (aka %SYSTEMROOT%)
+  * On Windows machines, you can find it in `C:\Users\Windows\` (aka `%SYSTEMROOT%`)
   * On non-Windows machines, it lives in `/usr/bin`
 * **uninstall:** Careful, executing this script will not only remove the tstljava script from your command line path, but will also delete the *TSTL-Java Home Directory*.  Requires root/admin permissions.
 
