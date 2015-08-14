@@ -8,7 +8,7 @@ A Repeatable is an abstract Java class which represents a section of a TSTL Acti
 The most common subclass of Repeatable. This represents a group of variables defined in the TSTL pool. If INT is defined in TSTL as `pool: Integer %INT% 2` then the PoolEntry's list size is 2.  The legal values to call `getAsJava(i)` is 0 and 1.  Because groups of pool variables are stored as ArrayLists in Java, the `getAsJava` method will `return var_INT.get(0/1)`.
 
 ##NumRange
-NumRange is also a subclass of Repeatable. In T
+NumRange is also a subclass of Repeatable. In TSTL, it is represented by %[0..5]%, were 0 and 5 can be replaced with any integers as long as the second is greater than the first. For NumRanges the "list size" is calculated by (hi-low)+1.  `getAsJava` will return `low+i`.
 
 #Parsing
 
