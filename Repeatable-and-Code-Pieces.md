@@ -5,6 +5,10 @@ Repeatables and Code Pieces work together in TSTL-Java to represent a line in th
 A Repeatable is an abstract Java class which represents a section of a TSTL Action Line which can modify itself to make one or more representations of itself in Java.  Each Repeatable has a "list size" which determines how many different versions of itself can be made.  This is why the `abstract getAsJava(int i)` method takes an integer; it needs to know what representation of itself it should output. **Note:** valid integers to pass to the `getAsJava` method fall between zero to "list size" - 1.
 
 ##PoolEntry
+The most common subclass of Repeatable. This represents a group of variables defined in the TSTL pool. If INT is defined in TSTL as `pool: Integer %INT% 2` then the PoolEntry's list size is 2.  The legal values to call `getAsJava(i)` is 0 and 1.  Because groups of pool variables are stored as ArrayLists in Java, the `getAsJava` method will `return var_INT.get(0/1)`.
+
+##NumRange
+NumRange is also a subclass of Repeatable. In T
 
 #Parsing
 
