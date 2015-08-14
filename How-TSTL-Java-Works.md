@@ -8,8 +8,6 @@ Learning how TSTL-Java works behind the scenes will allow you to modify or custo
 * `$HOME/.tstljava/` on non-Windows machines 
 
 ##Installation
-Please note that install, uninstall, and command line execution scripts are not yet available for Windows machines.
-
 
 Newer releases of this tool come with an install package, stored as a .zip archive.  This package includes the following [files](https://github.com/flipturnapps/TSTL-Java/tree/master/tools/install):
 * **install:** This shell (and soon to be) batch script installs the tool on a client machine, placing important tstl files. Requires root/admin permissions.
