@@ -10,7 +10,7 @@ Learning how TSTL-Java works behind the scenes will allow you to modify or custo
 ##Installation
 
 Newer releases of this tool come with an install package, stored as a .zip archive.  This package includes the following [files](https://github.com/flipturnapps/TSTL-Java/tree/master/tools/install):
-* **install:** This shell (and soon to be) batch script installs the tool on a client machine, placing important tstl files. Requires root/admin permissions.
+* **install:** This shell or batch script installs the tool on a client machine, placing important tstl files. Requires root/admin permissions.
 * **tstljava.jar:** This is the main file behind the work that TSTL-Java does. On installation, it is stored in the *TSTL-Java Home Directory*. Its responsibilites include:
   * Searching for and parsing a valid [.tstl file](https://github.com/flipturnapps/TSTL-Java/tree/master/tstl-samples).
   * Copying SUT.java and its dependencies to the gensrc folder within the working directory
