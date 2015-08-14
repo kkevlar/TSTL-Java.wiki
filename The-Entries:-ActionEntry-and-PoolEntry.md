@@ -1,1 +1,0 @@
-ActionEntry and PoolEntry are java classes that are a part of tstljava, each representing a line of tstl. 
