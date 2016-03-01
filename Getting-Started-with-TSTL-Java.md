@@ -16,7 +16,7 @@ See "help" displayed? Good! Nothing broke. Please proceed to the next section.
 
 This section will walk you through running your first example test.
 
-1. For this demonstration, please use [bug_intParse.tstl](https://github.com/flipturnapps/TSTL-Java/blob/master/tstl-samples/bug_intParse.tstl) as the source .tstl file. Download it from the included link.
+1. For this demonstration, please use [bug_intParse.tstl](https://github.com/flipturnapps/TSTL-Java/blob/testprojects/bug_intParse.tstl) as the source .tstl file. Download it from the included link.
 * Move the .tstl sample file (from your downloads) to an empty folder.
   * The folder name should have no spaces in it.
   * It's easiest to create an empty folder on your desktop named "tstltest" and move the tstl source file to there
